@@ -43,31 +43,31 @@ Shangjie Pan, Haochuan Lei, Yinghao Yang, Dongrong Zhang, Dong Du, **Hang Lu\* (
 Silin Liu, Yinghao Yang, Fuping Li, **Hang Lu\* (路航)** and Xiaowei Li<br>
 63nd ACM/EDAC/IEEE Design Automation Conference (**DAC, CCF A类**), 2026.
 
-[<big>**Hypnos: A Hardware-Software Co-Design Framework for Memory-Efficient Homomorphic Processing**</big>](/files/CR.pdf)<br>
+[<big>**Hypnos: A Hardware-Software Co-Design Framework for Memory-Efficient Homomorphic Processing**</big>](/files/Hypnos-TCAD2026.pdf)<br>
 Haoxuan Wang, Yinghao Yang, Shangjie Pan, **Hang Lu\* (路航)**, Xiaowei Li<br>
 IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (**TCAD, CCF A类**), 2026.
 
-[<big>**PIRacle: A Fast and Scalable Private Information Retrieval System for Key-Value Stores**</big>](/files/CR.pdf)<br>
+[<big>**PIRacle: A Fast and Scalable Private Information Retrieval System for Key-Value Stores**</big>](/files/PIRacle-TC2026.pdf)<br>
 Zehao Chen, Zhaoyan Shen, Yi Wang, **Hang Lu (路航)**, Lei Ju<br>
 IEEE Transactions on Computers (**TC, CCF A类**), 2026.
 
-[<big>**SoK: Analysis of Accelerator TEE Designs**</big>](/files/CR.pdf)<br>
+[<big>**SoK: Analysis of Accelerator TEE Designs**</big>](/files/SoK-NDSS2026.pdf)<br>
 Chenxu Wang, Junjie Huang, Yujun Liang, Xuanyao Peng, Yuqun Zhang, Fengwei Zhang, Jiannong Cao, **Hang Lu (路航)**, Rui Hou, Shoumeng Yan, Tao Wei, Zhengyu He<br>
 Network and Distributed System Security Symposium (**NDSS, CCF A类**), 2026.
 
-[<big>**Conflux: A High-Performance Keyword Private Retrieval System for Dynamic Datasets**</big>](/files/CR.pdf)<br>
+[<big>**Conflux: A High-Performance Keyword Private Retrieval System for Dynamic Datasets**</big>](/files/Conflux-HPCA2026.pdf)<br>
 Zehao Chen, Zhaoyan Shen, Qian Wei, **Hang Lu (路航)**, Lei Ju<br>
 IEEE 32nd International Symposium on High-Performance Computer Architecture (**HPCA, CCF A类**), 2026.
 
-[<big>**FlexMem: High-Parallel Near-Memory Architecture for Flexible Dataflow in Fully Homomorphic Encryption**</big>](/files/CR.pdf)<br>
+[<big>**FlexMem: High-Parallel Near-Memory Architecture for Flexible Dataflow in Fully Homomorphic Encryption**</big>](/files/FlexMem-ASPDAC2026.pdf)<br>
 Shangyi Shi, Husheng Han, Jianan Mu, Xinyao Zheng, Ling Liang, **Hang Lu (路航)**, Zidong Du, Xiaowei Li, Xing Hu<br>
 The 31st Asia and South Pacific Design Automation Conference (ASPDAC, CCF C类), 2026.
 
-[<big>**AceHomo: Accelerating Privacy Preserving Inference through Dynamic Level Adjustment**</big>](/files/CR.pdf)<br>
+[<big>**AceHomo: Accelerating Privacy Preserving Inference through Dynamic Level Adjustment**</big>](/files/AceHomo-ICCD2025.pdf)<br>
 Hongyan Li, Jinkai Zhang, **Hang Lu\* (路航)**, Xiaowei Li<br>
 The 43rd IEEE International Conference on Computer Design (**ICCD, CCF B类**), 2025.
 
-[<big>**SecNPU: Securing LLM inference on NPU**</big>](/files/CR.pdf)<br>
+[<big>**SecNPU: Securing LLM inference on NPU**</big>](/files/SecNPU-ICCD2025.pdf)<br>
 Xuanyao Peng, Yinghao Yang, Shangjie Pan, Junjie Huang, Yujun Liang, **Hang Lu\* (路航)**, Fengwei Zhang and Xiaowei Li<br>
 The 43rd IEEE International Conference on Computer Design (**ICCD, CCF B类**), 2025.
 
@@ -75,7 +75,7 @@ The 43rd IEEE International Conference on Computer Design (**ICCD, CCF B类**), 
 Yinghao Yang, Xicheng Xu, Liang Chang, **Hang Lu\* (路航)**, Xiaowei Li<br>
 IEEE/ACM 58th International Symposium on Microarchitecture (**MICRO, CCF A类**)，2025.
 
-[<big>**SmartPIR: A Private Information Retrieval System using Computational Storage Devices**</big>](/files/CR.pdf)<br>
+[<big>**SmartPIR: A Private Information Retrieval System using Computational Storage Devices**</big>](/files/SmartPIR-MICRO2025.pdf)<br>
 Zehao Chen, Honghui You, Qian Wei, **Hang Lu (路航)**, Zhaoyan Shen, Lei Ju<br>
 IEEE/ACM 58th International Symposium on Microarchitecture (**MICRO, CCF A类**)，2025.
 
@@ -91,7 +91,7 @@ The 2025 International Conference on Computer-Aided Design (**ICCAD, CCF B类**)
 Yunkun Liao, Jingya Wu, Wenyan Lu, **Hang Lu\* (路航)**, Xiaowei Li and Guihai Yan<br>
 The 2025 International Conference on Computer-Aided Design (**ICCAD, CCF B类**), 2025.
 
-[<big>**LayerTEE: Decoupled Memory Protection for Scalable Multi-Layer Communication on RISC-V**</big>](/files/LayerTEE_TCAD2025.pdf)<br>
+[<big>**LayerTEE: Decoupled Memory Protection for Scalable Multi-Layer Communication on RISC-V**</big>](/files/LayerTEE-TCAD2026.pdf)<br>
 Shangjie Pan, Yinghao Yang, Xuanyao Peng, Xiquan Zhao, Dong Du, **Hang Lu\* (路航)**, Yubin Xia, Xiaowei Li<br>
 IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (**TCAD, CCF A类**), 2025.
 
@@ -107,7 +107,7 @@ Haoxuan Wang, Yinghao Yang, **Hang Lu\* (路航)**, Xiaowei Li<br>
 Haoxuan Wang, Yinghao Yang, Jinkai Zhang, **Hang Lu\* (路航)**, Xiaowei Li<br>
 62nd ACM/EDAC/IEEE Design Automation Conference (**DAC, CCF A类**), 2025.
 
-[<big>**Trident: the Acceleration Architecture for High-Performance Private Set Intersection**</big>](/files/Trident_TC2025.pdf)<br>
+[<big>**Trident: the Acceleration Architecture for High-Performance Private Set Intersection**</big>](/files/Trident-TC2025.pdf)<br>
 Jinkai Zhang, Yinghao Yang, Zhe Zhou, Zhicheng Hu, Xin Zhao, Liang Chang, **Hang Lu\* (路航)**, Xiaowei Li<br>
 IEEE Transactions on Computers (**TC, CCF A类**), 2025.
 
